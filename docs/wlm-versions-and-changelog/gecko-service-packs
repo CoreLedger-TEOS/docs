@@ -1,0 +1,22 @@
+---
+description: Gecko Service Pack version available starting 28.01.2027.
+---
+
+# Gecko Service Packs
+
+<p className="doc-description">Gecko Service Pack version available starting 28.01.2027.</p>
+
+## Gecko Service Pack 1 (delivered on January, 28)
+
+### Changes:
+
+*   **The release includes several security improvements**
+
+### Fixes:
+
+*   **Fixed Teos API error handling**
+
+    The TEOS API error handling was improved and bugs were fixed
+
+
+
