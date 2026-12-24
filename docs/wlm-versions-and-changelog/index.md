@@ -5,6 +5,7 @@ You can check the changelog of each version on a corresponding page. We announce
 ### Released versions
 | Version                  | Release date |
 | ------------------------ | ------------ |
+| Gecko: Service Pack 1    | 28.01.2027   |
 | Gecko                    | 30.06.2026   |
 | Fox: Service Pack 2      | 26.02.2026   |
 | Fox: Service Pack 1      | 17.02.2026   |
